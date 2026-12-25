@@ -1,0 +1,8 @@
+# Large source photos and videos (not needed by the site)
+Assets/
+
+# Local and tool files
+node_modules/
+.vercel/
+*.log
+.DS_Store
