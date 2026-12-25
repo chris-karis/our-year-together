@@ -1,5 +1,5 @@
 # Large source photos and videos (not needed by the site)
-Assets/
+/Assets/
 
 # Local and tool files
 node_modules/
